@@ -13,29 +13,30 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "journal/live avec replay/EURUSD/2026/Success December 2025/Success 2/04 Decembre.md",
+                "file": "journal/live sans replay/GER40/07 - 02 Decembre.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "04 Decembre"
+              "title": "07 - 02 Decembre"
             }
           },
           {
-            "id": "6d13af31ee0b2905",
+            "id": "c24b23431b3852e9",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "journal/live avec replay/EURUSD/2026/Success December 2025/Success 2/04 Decembre.md",
+                "file": "journal/live sans replay/EURUSD/08 - 03 Decembre.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "04 Decembre"
+              "title": "08 - 03 Decembre"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -211,53 +212,53 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "c455af5a174030ae",
+  "active": "c24b23431b3852e9",
   "lastOpenFiles": [
-    "Assets/Attachments/Pasted image 20261129174238.png",
-    "Assets/Attachments/Pasted image 20261129174134.png",
+    "Assets/Attachments/Pasted image 20261203093331.png",
     "Excalidraw/Drawing 2026-08-30 12.48.36.excalidraw.md",
-    "Assets/Attachments/Pasted Image 20261129174041_897.png",
+    "Assets/Attachments/Pasted Image 20261203092452_031.png",
+    "journal/live sans replay/EURUSD/08 - 03 Decembre.md",
+    "Assets/Attachments/Pasted image 20261203092446.png",
+    "Assets/Attachments/Pasted image 20261203092358.png",
+    "Assets/Attachments/Pasted image 20261203092250.png",
+    "Assets/Attachments/Pasted image 20261203091959.png",
+    "Assets/Attachments/Pasted Image 20261203091351_005.png",
+    "Assets/Attachments/Pasted image 20261203091300.png",
+    "journal/live sans replay/EURUSD/07 - 02 Decembre.md",
     "journal/live avec replay/EURUSD/2026/Success December 2025/Success 2/04 Decembre.md",
-    "Assets/Attachments/Pasted image 20261129173921.png",
-    "Assets/Attachments/Pasted image 20261129173917.png",
-    "Assets/Attachments/Pasted Image 20261129173652_026.png",
-    "Assets/Attachments/Pasted image 20261129173439.png",
-    "Assets/Attachments/Pasted image 20261129173327.png",
-    "Assets/Attachments/Pasted image 20261129173140.png",
-    "Assets/Attachments/Pasted Image 20261129172850_483.png",
-    "journal/live avec replay/EURUSD/2026/Success December 2025/Success 2/0.1 TR.md",
-    "Assets/Attachments/Pasted image 20261129172637.png",
+    "Assets/Attachments/Pasted Image 20261203091224_773.png",
+    "journal/live sans replay/GER40/07 - 02 Decembre.md",
+    "Assets/Attachments/Pasted image 20261202204955.png",
+    "Assets/Attachments/Pasted Image 20261202204742_173.png",
+    "journal/live sans replay/EURUSD/Gagné.md",
+    "journal/live sans replay/EURUSD/06 - 01 Decembre.md",
+    "journal/live sans replay/GER40/Gagné.md",
+    "journal/live sans replay/GER40/06 - 01 Decembre.md",
     "journal/live avec replay/EURUSD/2026/Success December 2025/Success 1/04 Decembre.md",
-    "journal/live avec replay/EURUSD/2026/Success December 2025/Success 2",
-    "journal/live avec replay/EURUSD/2026/Success December 2025/Success 1/0.01 TR.md",
-    "journal/live avec replay/EURUSD/2026/Success December 2025/Success 1",
-    "journal/live avec replay/EURUSD/2026/Success December 2025/Success 1/03 Decembre.md",
+    "journal/live sans replay/GER40/05 - 30 Novembre.md",
+    "journal/live sans replay/EURUSD/0.01 TR.md",
+    "journal/live sans replay/EURUSD/05 - 30 Novembre.md",
     "journal/live avec replay/EURUSD/2026/Success December 2025/Success 1/02 Decembre.md",
     "journal/live avec replay/EURUSD/2026/Success December 2025/Success 1/01 Decembre.md",
+    "journal/live avec replay/EURUSD/2026/Success December 2025/Success 1/0.01 TR.md",
     "journal/live sans replay/EURUSD/01 - 24 Novembre.md",
+    "journal/live sans replay/EURUSD/Perdu.md",
+    "journal/live avec replay/EURUSD/2026/Session Trading/Ger40/Perdu.md",
+    "journal/live avec replay/EURUSD/2026/Session Trading/Ger40/Gagné.md",
+    "journal/live avec replay/EURUSD/2026/Session Trading/Ger40",
+    "journal/live avec replay/EURUSD/2026/Session Trading",
+    "journal/live avec replay/EURUSD/2026/Success December 2025/Success 2/0.1 TR.md",
+    "journal/live avec replay/EURUSD/2026/Success December 2025/Success 2",
+    "journal/live avec replay/EURUSD/2026/Success December 2025/Success 1",
+    "journal/live avec replay/EURUSD/2026/Success December 2025/Success 1/03 Decembre.md",
     "journal/live avec replay/EURUSD/2026/Success December 2025",
     "journal/live sans replay/GER40/01 - 24 Novembre.md",
     "journal/live sans replay/EURUSD/04 - 27 Novembre.md",
     "journal/live sans replay/GER40/02 - 25 Novembre TR.md",
-    "journal/live sans replay/GER40/03 - 26 Novembre TR.md",
-    "journal/live sans replay/GER40/04 - 27 Novembre.md",
-    "journal/live sans replay/EURUSD/03 - 26 Novembre TR.md",
-    "journal/live sans replay/EURUSD/02 - 25 Novembre TR.md",
-    "journal/live avec replay/EURUSD/2026/Success 10 (After Course)/Analyse/0.01 TR.md",
-    "journal/live avec replay/EURUSD/2026/Success 11 (After Course)/Analyse/0.01 TR.md",
-    "journal/live avec replay/EURUSD/2026/Success 11 (After Course)/Analyse/03 Juin.md",
-    "journal/live avec replay/EURUSD/2026/Success 11 (After Course)/Analyse/04 Juin.md",
-    "journal/live avec replay/EURUSD/2026/Success 11 (After Course)/04 juin.md",
-    "journal/live avec replay/EURUSD/2026/Success 11 (After Course)/Analyse/02 Juin.md",
-    "journal/live avec replay/EURUSD/2026/Success 12 (After Course)/Analyze/05 - 10 Juin.md",
-    "journal/live avec replay/EURUSD/2026/Success 12 (After Course)/Analyze/04 - 09 Juin.md",
-    "journal/live avec replay/EURUSD/2026/Success 12 (After Course)/Analyze/03 - 08 Juin.md",
     "journal/live avec replay/EURUSD/2026/Success 13(After Course)/Analyze/06 - 18 Juin",
     "journal/live avec replay/EURUSD/2026/Success 13(After Course)/Analyze",
     "journal/live avec replay/EURUSD/2026/Success 13(After Course)",
     "journal/live avec replay/EURUSD/2026/Success 12 (After Course)/Analyze",
-    "journal/live avec replay/EURUSD/2026/Success 12 (After Course)",
-    "journal/live avec replay/EURUSD/2026/Success 11 (After Course)/Analyse",
-    "journal/live avec replay/EURUSD/2026/Success 11 (After Course)"
+    "journal/live avec replay/EURUSD/2026/Success 12 (After Course)"
   ]
 }
