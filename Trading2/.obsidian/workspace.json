@@ -11,21 +11,9 @@
             "id": "c455af5a174030ae",
             "type": "leaf",
             "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "Assets/Excalidraw/Drawing 2026-08-30 12.48.36.excalidraw.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "Drawing 2026-08-30 12.48.36.excalidraw"
-            }
-          },
-          {
-            "id": "16e500e13d4f0f53",
-            "type": "leaf",
-            "state": {
               "type": "markdown",
               "state": {
-                "file": "journal/live sans replay/GER40/24 - 29 Decembre.md",
+                "file": "journal/live sans replay/EURUSD/25 - 30 Decembre TR.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -33,11 +21,22 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "24 - 29 Decembre"
+              "title": "25 - 30 Decembre TR"
+            }
+          },
+          {
+            "id": "16e500e13d4f0f53",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Assets/Excalidraw/Drawing 2026-08-30 12.48.36.excalidraw.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Drawing 2026-08-30 12.48.36.excalidraw"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -213,22 +212,24 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "16e500e13d4f0f53",
+  "active": "c455af5a174030ae",
   "lastOpenFiles": [
-    "Assets/Attachments/Pasted image 20261229194051.png",
-    "Assets/Attachments/Pasted image 20261229194020.png",
-    "Assets/Attachments/Pasted image 20261229194005.png",
+    "Assets/Attachments/Pasted image 20261230111738.png",
+    "Assets/Attachments/Pasted image 20261230111720.png",
+    "Assets/Attachments/Pasted image 20261230111644.png",
+    "journal/live sans replay/GER40/25 - 30 Decembre.md",
     "Assets/Excalidraw/Drawing 2026-08-30 12.48.36.excalidraw.md",
-    "Assets/Attachments/Pasted Image 20261229193830_080.png",
-    "journal/live sans replay/GER40/24 - 29 Decembre.md",
-    "Assets/Attachments/Pasted image 20261229193749.png",
-    "Assets/Attachments/Pasted image 20261229193730.png",
-    "Assets/Attachments/Pasted image 20261229193550.png",
-    "Assets/Attachments/Pasted image 20261229193459.png",
-    "Assets/Attachments/Pasted Image 20261229192912_382.png",
+    "Assets/Attachments/Pasted Image 20261230111353_411.png",
+    "Assets/Attachments/Pasted image 20261230111314.png",
+    "Assets/Attachments/Pasted image 20261230111310.png",
+    "Assets/Attachments/Pasted image 20261230111148.png",
+    "Assets/Attachments/Pasted image 20261230111116.png",
+    "Assets/Attachments/Pasted image 20261230111058.png",
+    "Assets/Attachments/Pasted Image 20261230110848_256.png",
+    "Assets/Attachments/Pasted image 20261230090014.png",
+    "journal/live sans replay/EURUSD/25 - 30 Decembre TR.md",
     "journal/live sans replay/EURUSD/24 - 29 Decembre.md",
-    "Assets/Attachments/Pasted image 20261229192359.png",
-    "Assets/Attachments/Pasted Image 20261229192337_752.png",
+    "journal/live sans replay/GER40/24 - 29 Decembre.md",
     "journal/live sans replay/EURUSD/05 - 30 Novembre.md",
     "journal/live sans replay/EURUSD/23 - 28 Decembre.md",
     "journal/live sans replay/GER40/23 - 28 Decembre.md",
@@ -249,8 +250,6 @@
     "journal/live sans replay/EURUSD/16 - 15 Decembre TR.md",
     "journal/live sans replay/EURUSD/15 - 14 Decembre TR - Debut.md",
     "journal/live sans replay/GER40/15 - 14 Decembre TR - Debut.md",
-    "journal/live avec replay/EURUSD/2026/Success December 2025/Success 1/01 Decembre.md",
-    "journal/live avec replay/EURUSD/2026/Success December 2025/Success 1/02 Decembre.md",
     "journal/live avec replay/EURUSD/2026/Session Trading/Ger40",
     "journal/live avec replay/EURUSD/2026/Session Trading",
     "journal/live avec replay/EURUSD/2026/Success December 2025/Success 2",
