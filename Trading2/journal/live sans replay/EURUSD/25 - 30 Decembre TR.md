@@ -20,3 +20,13 @@
 ![[Pasted image 20261230111720.png]]
 
 ![[Pasted image 20261230111738.png]]
+
+<hr>
+
+![[Pasted image 20261230182140.png]]
+
+![[Pasted image 20261230182303.png]]
+
+![[Pasted image 20261230182321.png]]
+
+![[Pasted image 20261230182351.png]]
